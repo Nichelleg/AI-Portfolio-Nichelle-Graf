@@ -23,7 +23,7 @@ I have 20+ years'experience in property renovation, investment, interior/exterio
 | **Institution** | Houston City College |
 | **Program** | Applied Artificial Intelligence & Robotics |
 | **Degree** | Bachelor of Applied Technology (BAT) |
-| **Status** | In Progress — Spring 2026 |
+| **Status** | In Progress — Fall 2026 |
 | **AI Program GPA** | 4.0 |
 
 ---
