@@ -66,7 +66,7 @@ my mathematical, programming, and analytical foundation.*
 | ITAI 1372 | AI in Cybersecurity | [AI-Cybersecurity-Spring2026](https://github.com/Nichelleg/AI-Cybersecurity) |
 | ITAI 2372 | AI Applications & Case Studies | [AI-Apps-ITAI2372](https://github.com/Nichelleg/AI-Apps-ITAI2372) |
 
-### 🔄 Fall 2026 — Advanced AI & Robotics (In Progress)
+### 🔄 Fall 2026 — Advanced AI & Robotics 
 
 | Course | Title | Repository |
 |--------|-------|------------|
