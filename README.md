@@ -53,27 +53,27 @@ my mathematical, programming, and analytical foundation.*
 
 | Course | Title | Repository |
 |--------|-------|------------|
-| ITAI 1370 | History of Artificial Intelligence | [AI-History](https://github.com/Nichelleg/AI-History) |
-| ITAI 1371 | Introduction to Machine Learning | [MachineLearning-ITAI1371](https://github.com/Nichelleg/Machine-Learning-ITAI1371) |
+| ITAI 1370 | History of Artificial Intelligence | [AI-History-ITAI1370](https://github.com/Nichelleg/AI-History) |
+| ITAI 1371 | Introduction to Machine Learning | [Machine Learning-ITAI1371](https://github.com/Nichelleg/Machine-Learning-ITAI1371) |
 | ITSC 1307 | UNIX I — Linux Operating Systems | [Linux-ITSC1307](https://github.com/Nichelleg/Linux-ITSC1307) |
-| ITNW 1313 | Computer Virtualization | [ComputerVirtualization-ITNW1313](https://github.com/Nichelleg/ComputerVirtualization-ITNW1313) |
+| ITNW 1313 | Computer Virtualization | [Computer Virtualization-ITNW1313](https://github.com/Nichelleg/ComputerVirtualization-ITNW1313) |
 
 ### ✅ Spring 2026 — Applied AI Specialization
 
 | Course | Title | Repository |
 |--------|-------|------------|
 | ITAI 2373 | Natural Language Processing | [NLP-ITAI2373](https://github.com/Nichelleg/NLP-ITAI2373) |
-| ITAI 1372 | AI in Cybersecurity | [AI-Cybersecurity-Spring2026](https://github.com/Nichelleg/AI-Cybersecurity) |
-| ITAI 2372 | AI Applications & Case Studies | [AI-Apps-ITAI2372](https://github.com/Nichelleg/AI-Apps-ITAI2372) |
+| ITAI 1372 | AI in Cybersecurity | [AI-Cybersecurity-ITAI1372](https://github.com/Nichelleg/AI-Cybersecurity) |
+| ITAI 2372 | AI Applications & Case Studies | [AI Apps-ITAI2372](https://github.com/Nichelleg/AI-Apps-ITAI2372) |
 
 ### ✅ Fall 2026 — Advanced AI & Robotics 
 
 | Course | Title | Repository |
 |--------|-------|------------|
-| ITAI 1378 | Computer Vision for AI | [ComputerVision-ITAI1378](https://github.com/Nichelleg/ComputerVision-ITAI1378) |
+| ITAI 1378 | Computer Vision for AI | [Computer Vision-ITAI1378](https://github.com/Nichelleg/ComputerVision-ITAI1378) |
 | ITAI 2374 | Robot Operating Systems & Platforms | [Robotics-ITAI2374](https://github.com/Nichelleg/Robotics-ITAI2374) |
 | ITAI 2376 | Deep Learning in AI | [DeepLearning-ITAI2376](https://github.com/Nichelleg/DeepLearning-ITAI2376) |
-| ITAI 2377 | Data Science in AI | [DataScience-ITAI2377](https://github.com/Nichelleg/DataScience-ITAI2377) |
+| ITAI 2377 | Data Science in AI | [Data Science-ITAI2377](https://github.com/Nichelleg/DataScience-ITAI2377) |
 | ITSE 1346 | Database Theory & Design (Oracle) | [DatabaseTheory-ITSE1346](https://github.com/Nichelleg/DatabaseTheory-ITSE1346) |
 
 ### Spring 2027 (Upcoming)
