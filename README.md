@@ -78,7 +78,12 @@ my mathematical, programming, and analytical foundation.*
 
 ### Spring 2027 (Upcoming)
 
-
+| Course | Title | Repository |
+|--------|-------|------------|
+| ITAI 3377| AI Edge & IOT |  |
+| ITAI 3378 | Finance and Business AI |  |
+| ITAI 3379 | AI in Robotics|  |
+| ITAI 4374 | Neuroscience as Model for AI |  |
 
 ---
 
