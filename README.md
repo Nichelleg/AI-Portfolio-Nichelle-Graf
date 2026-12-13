@@ -117,7 +117,7 @@ AI Ethics & Bias · Cybersecurity AI · Agentic Systems · Prompt Injection Defe
 
 A working proof of concept exploring textile classification for recycling using RGB photographs, near-infrared spectroscopy (NIR), and multimodal feature fusion. The project compares three SVM-based classifiers, using MobileNetV2 transfer learning for visual features and PCA for dimensionality reduction. NIR alone achieved the strongest held-out macro F1 (0.7143), exceeding the experimental target of 0.70. The test set contained only 14 samples, so the findings are preliminary. The repository includes four development notebooks, experimental results, presentation slides, and a recorded interactive demonstration with written explanations.
 
-→ [View PolyCycleSEE Repository](https://github.com/Nichelleg/PolyCycleSEE) · [Final Presentation](https://github.com/Nichelleg/PolyCycleSEE/blob/main/docs/presentation.pdf) · [Recorded Demo](https://drive.google.com/file/d/1wt6RQWeMULCahXM78v3OezJI94MJlD9Q/view?usp=drive_link)
+→ [View PolyCycleSEE Repository](https://github.com/Nichelleg/PolyCycleSEE) · [Final Presentation](https://github.com/Nichelleg/PolyCycleSEE/blob/main/docs/FP_Graf_Nichelle_ITAI1378.pdf) · [Recorded Demo](https://drive.google.com/file/d/1wt6RQWeMULCahXM78v3OezJI94MJlD9Q/view?usp=drive_link)
 
 ### SmolVLM — Property Inspection Reliability Audit
 *ITAI 1378 — Lab 08: Vision Transformers and Vision-Language Models*
