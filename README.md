@@ -8,11 +8,11 @@
 
 ## About Me
 
-I am a returning adult student pursuing a BAT in AI & Robotics, bringing my background in real estate investment, project management, marketing, and property care into the AI space. My focus is on building practical AI systems to optimize efficiency and steamline business processes.
+I am a returning adult student pursuing a BAT in AI & Robotics, bringing my background in real estate investment, project management, marketing, and property care into the AI space. My focus is on building practical AI systems to optimize efficiency and streamline business processes.
 
 My first degree is a B.L.S. in Communications & Media Studies from the University of Iowa — which turns out to be relevant in AI systems that process and understand human language.
 
-I have 20+ years'experience in property renovation, investment, interior/exterior design, and staging properties for sale or lease. I have been a real estate agent for over 12 years. More recently, I have worked in Airbnb property operations management and presentation where my attention to detail and producing a quality product has resulted in excellent guest experience reviews for hosts. This background shapes how I approach AI: I think about systems that have to work in the real world, under real constraints, with real consequences.
+I have 20+ years of experience in property renovation, investment, interior/exterior design, and staging properties for sale or lease. I have been a real estate agent for over 12 years. More recently, I have worked in Airbnb property operations management and presentation where my attention to detail and producing a quality product has contributed to excellent guest experience reviews for hosts. This background shapes how I approach AI: I think about systems that have to work in the real world, under real constraints, with real consequences.
 
 ---
  
@@ -23,8 +23,7 @@ I have 20+ years'experience in property renovation, investment, interior/exterio
 | **Institution** | Houston City College |
 | **Program** | Applied Artificial Intelligence & Robotics |
 | **Degree** | Bachelor of Applied Technology (BAT) |
-| **Status** | In Progress — Fall 2026 |
-| **AI Program GPA** | 4.0 |
+| **Status** | In progress |
 
 ---
 
@@ -95,6 +94,9 @@ Python · NLTK · spaCy · VADER · TextBlob · TF-IDF · BoW · N-Grams · Word
 **Machine Learning**
 Scikit-Learn · Pandas · NumPy · Seaborn · Matplotlib · Jupyter · VS Code
 
+**Computer Vision & Deep Learning**
+OpenCV · Image preprocessing · HOG · CNNs · MobileNetV2 · Transfer learning · PCA · SVM · YOLO11 · SAM 2 · TensorFlow/Keras · PyTorch · Hugging Face Transformers · Vision Transformers · Vision-language models
+
 **AI & Systems**
 Gemini 2.5 Flash · FAISS · sentence-transformers · RAG architecture · Streamlit · Vertex AI SDK · Google ADK
 
@@ -108,10 +110,26 @@ AI Ethics & Bias · Cybersecurity AI · Agentic Systems · Prompt Injection Defe
 
 ## Featured Projects
 
+### PolyCycle♻️SEE — Polyester's Hidden Identity
+*ITAI 1378 — Computer Vision Midterm & Final Project*
+
+**Know Your Fabric. Rethink Your Waste.**
+
+A working proof of concept exploring textile classification for recycling using RGB photographs, near-infrared spectroscopy (NIR), and multimodal feature fusion. The project compares three SVM-based classifiers, using MobileNetV2 transfer learning for visual features and PCA for dimensionality reduction. NIR alone achieved the strongest held-out macro F1 (0.7143), exceeding the experimental target of 0.70. The test set contained only 14 samples, so the findings are preliminary. The repository includes four development notebooks, experimental results, presentation slides, and a recorded interactive demonstration with written explanations.
+
+→ [View PolyCycleSEE Repository](https://github.com/Nichelleg/PolyCycleSEE) · [Final Presentation](https://github.com/Nichelleg/PolyCycleSEE/blob/main/docs/presentation.pdf) · [Recorded Demo](https://drive.google.com/file/d/1wt6RQWeMULCahXM78v3OezJI94MJlD9Q/view?usp=drive_link)
+
+### SmolVLM — Property Inspection Reliability Audit
+*ITAI 1378 — Lab 08: Vision Transformers and Vision-Language Models*
+
+An exploratory audit of a small vision-language model using image patching, visual question answering, chart interpretation, hallucination tests, and real property photographs. The audit documents incorrect and inconsistent descriptions and identifies the need for qualified human review before workplace use. This connects computer vision with real estate domain knowledge and AI risk assessment.
+
+→ [View Lab 08, notebook and saved results](https://github.com/Nichelleg/ComputerVision-ITAI1378/tree/main/Labs/L08)
+
 ### NewsBot Intelligence System
 *ITAI 2373 — NLP Midterm & Final Project*
 
-A production-ready news categorization and querying platform built end-to-end across two project phases. The midterm delivered a multi-pipeline NLP system using TF-IDF and topic modeling (LDA/NMF) for automated news classification. The final project (NewsBot 2.0) extended it with transformer-based embeddings, named entity recognition, and a conversational AI interface for live news querying.
+A working news categorization and querying prototype built end-to-end across two project phases. The midterm delivered a multi-pipeline NLP system using TF-IDF and topic modeling (LDA/NMF) for automated news classification. The final project (NewsBot 2.0) extended it with transformer-based embeddings, named entity recognition, and a conversational AI interface for live news querying.
 
 → [View Repository](https://github.com/Nichelleg/NLP-ITAI2373)
 
@@ -123,3 +141,9 @@ A startup-pitched API for detecting AI-generated content using a Retrieval-Augme
 *Repository coming soon.*
 
 ---
+
+## Contact
+
+- GitHub: [Nichelleg](https://github.com/Nichelleg)
+- Email: [gonichebiz@gmail.com](mailto:gonichebiz@gmail.com)
+- LinkedIn: [Nichelle Graf](https://www.linkedin.com/in/nichelle-graf)
