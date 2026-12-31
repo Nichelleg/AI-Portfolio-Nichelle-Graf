@@ -21,7 +21,7 @@ I have 20+ years of experience in property renovation, investment, interior/exte
 | | |
 |---|---|
 | **Institution** | Houston City College |
-| **Program** | Applied Artificial Intelligence & Robotics |
+| **Program** | Artificial Intelligence & Robotics |
 | **Degree** | Bachelor of Applied Technology (BAT) |
 | **Status** | In progress |
 
@@ -137,8 +137,6 @@ A working news categorization and querying prototype built end-to-end across two
 *ITAI 2371 — AI in Cybersecurity Midterm*
 
 A startup-pitched API for detecting AI-generated content using a Retrieval-Augmented Generation pipeline. Built with Gemini 2.5 Flash, FAISS vector store, and sentence-transformers. Designed to serve content platforms, academic institutions, and media organizations needing verifiable content authenticity.
-
-*Repository coming soon.*
 
 ---
 
